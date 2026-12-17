@@ -2,7 +2,7 @@
 
 Kicking off Day 1 of the **#90DaysOfDevOps** challenge today.
 
-I'm following along with **TrainWithShubham (Udaan Batch 11)** and using this repo to document my notes, hands-on practice, and daily progress as I go.
+I'm following along with **TrainWithShubham** and using this repo to document my notes, hands-on practice, and daily progress as I go.
 
 ## What DevOps Means to Me
 
