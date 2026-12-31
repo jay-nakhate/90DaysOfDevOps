@@ -99,4 +99,4 @@ scp -i <your-key>.pem ubuntu@<EC2_PUBLIC_IP>:~/access.log .
 
 ## Evidence
 
-* [View Full 5-Slide PDF Carousel](./Day-08-Cloud-Server.pdf) — Cover Image, EC2 Console, Live Nginx Webpage, SS1 (`docker` & `nginx`), and Combined SS2 + SS3 (`systemctl` status & access logs).
+* [View Full 5-Slide PDF Carousel](./day-08-cloud-server.pdf) — Cover Image, EC2 Console, Live Nginx Webpage, SS1 (`docker` & `nginx`), and Combined SS2 + SS3 (`systemctl` status & access logs).
